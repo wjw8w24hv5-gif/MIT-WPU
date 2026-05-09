@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamika | Portfolio</title>
+    <meta name="description" content="Portfolio of Shamika, an aspiring Computer Scientist, Footballer, and Leader.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(10, 10, 12, 0.7), rgba(10, 10, 12, 0.7)), url('assets/hero-bg.png');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">SHAMIKA</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Hi, I'm Shamika</h1>
+        <p>Aspiring Computer Scientist • Football Enthusiast • Dedicated Leader</p>
+        <a href="#about" class="btn">Explore My Journey</a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    I am a passionate individual currently pursuing my journey in the field of <strong>Computer Science</strong>. 
+                    With a strong academic foundation, scoring 86% in my 10th Board Examinations at Walnut School, 
+                    I am now focused on obtaining my Diploma and Degree in Computer Science.
+                </p>
+                <p>
+                    Beyond academics, I am a well-rounded individual. I served as a <strong>House Captain</strong> in school, 
+                    honing my leadership and organizational skills. I am also an avid sportsperson, having been part of 
+                    the school football team and being an excellent swimmer.
+                </p>
+            </div>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>86%</h3>
+                    <p>10th Boards</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Leader</h3>
+                    <p>House Captain</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Athlete</h3>
+                    <p>Football & Swim</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Tech</h3>
+                    <p>CS Aspirant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img">Project Alpha</div>
+                <div class="project-info">
+                    <h3>Smart School System</h3>
+                    <p>A conceptual project focusing on school management and student leadership tracking.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">Project Beta</div>
+                <div class="project-info">
+                    <h3>Football Analytics</h3>
+                    <p>Exploring data science through the lens of sports performance and team statistics.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">Project Gamma</div>
+                <div class="project-info">
+                    <h3>Personal Portfolio</h3>
+                    <p>This very website, built with modern semantic HTML5 and premium CSS styling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Shamika. All rights reserved.</p>
+        <p>Built with passion for Computer Science & Design.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
